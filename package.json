@@ -3,12 +3,12 @@
   "version": "1.0.0",
   "private": true,
   "description": "Hot Jungle: a run-and-gun arcade game - five jungle missions with bosses, in one HTML page (fan-made)",
-  "author": "ALEXalesha",
+  "author": "MechtaFork",
   "license": "MIT",
-  "homepage": "https://alexalesha.github.io/HotJungle/",
+  "homepage": "https://mechtafork.github.io/HotJungle/",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/ALEXalesha/HotJungle.git"
+    "url": "git+https://github.com/MechtaFork/HotJungle.git"
   },
   "scripts": {
     "test": "playwright test"
